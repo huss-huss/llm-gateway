@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/huss-huss/llm-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/huss-huss/llm-gateway/actions/workflows/ci.yml)
 
+![Terminal demo](docs/demo.gif)
+
 A self-hosted gateway for production LLM traffic: one OpenAI-compatible API across providers,
 with routing and fallback, response caching, per-key budgets and rate limits, tracing, and evals.
 
